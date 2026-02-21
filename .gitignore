@@ -1,0 +1,6 @@
+*.png
+*.pkl
+*.pth
+*.pyc
+*.json
+/myvenv
